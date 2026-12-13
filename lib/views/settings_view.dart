@@ -16,9 +16,6 @@ import 'cluster_view.dart';
 import 'log_view.dart';
 import '../core/haptics.dart';
 
-/// Identifies a locally compiled build (set with --dart-define=BUILD_ID=...).
-const String _buildId = String.fromEnvironment('BUILD_ID');
-
 const _tabular = [FontFeature.tabularFigures()];
 
 class SettingsView extends GetView<SettingsController> {
@@ -153,9 +150,7 @@ class SettingsView extends GetView<SettingsController> {
                   child: Image.asset('assets/icons/appicon.png',
                       width: 32, height: 32),
                 ),
-                title: _buildId.isEmpty
-                    ? 'PrivateLM'
-                    : 'PrivateLM · build $_buildId',
+                title: AppConstants.appTitle,
                 subtitle: controller.appVersion.value.isEmpty
                     ? 'by orailnoor & techjarves'
                     : 'Version ${controller.appVersion.value} · by orailnoor & techjarves',

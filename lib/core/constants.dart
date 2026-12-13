@@ -1,6 +1,13 @@
 class AppConstants {
   AppConstants._();
 
+  /// Identifies a locally compiled build (--dart-define=BUILD_ID=...).
+  static const String buildId = String.fromEnvironment('BUILD_ID');
+
+  /// App name, followed by the build id when one was set at compile time.
+  static String get appTitle =>
+      buildId.isEmpty ? 'PrivateLM' : 'PrivateLM - $buildId';
+
   // Hive Box Names
   static const String chatSessionsBox = 'chat_sessions';
   static const String chatMessagesBox = 'chat_messages';
