@@ -34,7 +34,7 @@ class OpenAiServerService {
   /// is reachable from this device only. Network mode must be paired with an
   /// API key; the caller is responsible for supplying one.
   Future<void> start({
-    int port = 8080,
+    int port = 3003,
     String? apiKey,
     bool allowNetwork = false,
     void Function(String)? onLog,

@@ -5,7 +5,7 @@ class OpenAiServerService {
   String? get localUrl => null;
 
   Future<void> start({
-    int port = 8080,
+    int port = 3003,
     String? apiKey,
     bool allowNetwork = false,
     void Function(String)? onLog,

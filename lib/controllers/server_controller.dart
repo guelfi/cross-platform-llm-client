@@ -33,7 +33,7 @@ class ServerController extends GetxController {
 
   late final TextEditingController apiKeyCtrl;
 
-  static const int port = 8080;
+  static const int port = 3003;
 
   @override
   void onInit() {
